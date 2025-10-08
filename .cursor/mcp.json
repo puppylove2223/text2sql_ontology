@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ontology-text2sql": {
+      "command": "py",
+      "args": ["-3", "-u", "C:\\Users\\bvino\\Documents\\Ontology Text2SQL\\mcp_server.py"]
+    }
+  }
+}

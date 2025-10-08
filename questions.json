@@ -1,0 +1,100 @@
+[
+  {
+    "question": "Which suppliers' products are most frequently ordered together by the same customer?",
+    "expected_format": "[{\"Supplier1\": \"Supplier Name A\", \"Supplier2\": \"Supplier Name B\", \"co_order_count\": 42}]",
+    "plan": "Self-join order lines within the same order to count co-ordered supplier pairs; aggregate across all orders.",
+    "SQL_query": "SELECT s1.CompanyName AS Supplier1, s2.CompanyName AS Supplier2, COUNT(DISTINCT od1.OrderID) AS co_order_count FROM [Order Details] od1 JOIN Products p1 ON p1.ProductID = od1.ProductID JOIN Suppliers s1 ON s1.SupplierID = p1.SupplierID JOIN [Order Details] od2 ON od2.OrderID = od1.OrderID AND od2.ProductID > od1.ProductID JOIN Products p2 ON p2.ProductID = od2.ProductID JOIN Suppliers s2 ON s2.SupplierID = p2.SupplierID WHERE s1.SupplierID <> s2.SupplierID GROUP BY s1.CompanyName, s2.CompanyName ORDER BY co_order_count DESC LIMIT 50;",
+    "analysis": "Treats ‘ordered together’ as co-occurrence within the same order; higher counts indicate stronger joint demand between suppliers."
+  },
+  {
+    "question": "Which suppliers provide products that are often used as ingredients or complements to others?",
+    "expected_format": "[{\"Supplier1\": \"Supplier Name A\", \"Supplier2\": \"Supplier Name B\", \"common_usage_count\": 15}]",
+    "plan": "Measure breadth of complementarity by counting distinct product-pairs co-ordered across two suppliers (variety, not just frequency).",
+    "SQL_query": "SELECT s1.CompanyName AS Supplier1, s2.CompanyName AS Supplier2, COUNT(DISTINCT CASE WHEN p1.ProductID < p2.ProductID THEN p1.ProductID || '-' || p2.ProductID ELSE p2.ProductID || '-' || p1.ProductID END) AS common_usage_count FROM [Order Details] od1 JOIN Products p1 ON p1.ProductID = od1.ProductID JOIN Suppliers s1 ON s1.SupplierID = p1.SupplierID JOIN [Order Details] od2 ON od2.OrderID = od1.OrderID AND od2.ProductID <> od1.ProductID JOIN Products p2 ON p2.ProductID = od2.ProductID JOIN Suppliers s2 ON s2.SupplierID = p2.SupplierID WHERE s1.SupplierID <> s2.SupplierID GROUP BY s1.CompanyName, s2.CompanyName ORDER BY common_usage_count DESC LIMIT 50;",
+    "analysis": "Higher distinct product-pair counts suggest the two suppliers’ assortments are commonly combined, indicative of ingredient/complement usage breadth."
+  },
+  {
+    "question": "Which suppliers collectively fulfill the largest share of high-value orders (>$10,000)?",
+    "expected_format": "[{\"Supplier\": \"Supplier Name A\", \"high_value_order_total\": 152000}]",
+    "plan": "Compute order totals, filter orders over $10,000, then sum the revenue attributable to each supplier within those orders.",
+    "SQL_query": "WITH order_totals AS ( SELECT od.OrderID, SUM(od.UnitPrice * od.Quantity * (1 - od.Discount)) AS order_total FROM [Order Details] od GROUP BY od.OrderID ), high_orders AS ( SELECT OrderID FROM order_totals WHERE order_total > 10000 ) SELECT s.CompanyName AS Supplier, SUM(od.UnitPrice * od.Quantity * (1 - od.Discount)) AS high_value_order_total FROM [Order Details] od JOIN Products p ON p.ProductID = od.ProductID JOIN Suppliers s ON s.SupplierID = p.SupplierID JOIN high_orders h ON h.OrderID = od.OrderID GROUP BY s.CompanyName ORDER BY high_value_order_total DESC LIMIT 50;",
+    "analysis": "Attributes only the high-value orders’ line revenue to suppliers; multiple suppliers can contribute to the same order."
+  },
+  {
+    "question": "Are there suppliers whose products rarely appear together in the same order?",
+    "expected_format": "[{\"Supplier1\": \"Supplier Name A\", \"Supplier2\": \"Supplier Name B\", \"rare_co_order_count\": 1}]",
+    "plan": "Compute co-order counts per supplier pair and surface the smallest non-zero counts (rarest co-occurrences).",
+    "SQL_query": "SELECT s1.CompanyName AS Supplier1, s2.CompanyName AS Supplier2, COUNT(DISTINCT od1.OrderID) AS rare_co_order_count FROM [Order Details] od1 JOIN Products p1 ON p1.ProductID = od1.ProductID JOIN Suppliers s1 ON s1.SupplierID = p1.SupplierID JOIN [Order Details] od2 ON od2.OrderID = od1.OrderID AND od2.ProductID > od1.ProductID JOIN Products p2 ON p2.ProductID = od2.ProductID JOIN Suppliers s2 ON s2.SupplierID = p2.SupplierID WHERE s1.SupplierID <> s2.SupplierID GROUP BY s1.CompanyName, s2.CompanyName HAVING rare_co_order_count <= 2 ORDER BY rare_co_order_count ASC, Supplier1, Supplier2 LIMIT 50;",
+    "analysis": "Shows supplier pairs that almost never appear together in a basket; consider these as non-complementary or separated sourcing patterns."
+  },
+  {
+    "question": "Which employee pairs tend to handle orders for the same customers in the same period?",
+    "expected_format": "[{\"Employee1\": \"John Doe\", \"Employee2\": \"Jane Smith\", \"shared_customers_count\": 7}]",
+    "plan": "Define period as month (YYYY-MM). Count distinct customer-months served by both employees.",
+    "SQL_query": "WITH order_months AS ( SELECT o.OrderID, o.CustomerID, o.EmployeeID, strftime('%Y-%m', o.OrderDate) AS ym FROM Orders o ) SELECT e1.FirstName || ' ' || e1.LastName AS Employee1, e2.FirstName || ' ' || e2.LastName AS Employee2, COUNT(DISTINCT om1.CustomerID || ':' || om1.ym) AS shared_customers_count FROM order_months om1 JOIN order_months om2 ON om2.CustomerID = om1.CustomerID AND om2.ym = om1.ym AND om2.EmployeeID > om1.EmployeeID JOIN Employees e1 ON e1.EmployeeID = om1.EmployeeID JOIN Employees e2 ON e2.EmployeeID = om2.EmployeeID GROUP BY Employee1, Employee2 ORDER BY shared_customers_count DESC LIMIT 50;",
+    "analysis": "Highlights overlapping coverage/collaboration where two employees serve the same customer in the same month."
+  },
+  {
+    "question": "Who are the employees most associated with high repeat-customer ratios?",
+    "expected_format": "[{\"Employee\": \"Employee Name\", \"repeat_customer_ratio\": 0.85}]",
+    "plan": "For each employee, compute repeat_customer_ratio = repeat customers (≥2 orders) / distinct customers served.",
+    "SQL_query": "WITH emp_customer_orders AS ( SELECT o.EmployeeID, o.CustomerID, COUNT(*) AS orders_for_customer FROM Orders o GROUP BY o.EmployeeID, o.CustomerID ), emp_stats AS ( SELECT EmployeeID, COUNT(DISTINCT CustomerID) AS total_customers, SUM(CASE WHEN orders_for_customer >= 2 THEN 1 ELSE 0 END) AS repeat_customers FROM emp_customer_orders GROUP BY EmployeeID ) SELECT e.FirstName || ' ' || e.LastName AS Employee, CAST(repeat_customers AS REAL) / NULLIF(total_customers, 0) AS repeat_customer_ratio FROM emp_stats es JOIN Employees e ON e.EmployeeID = es.EmployeeID WHERE total_customers >= 5 ORDER BY repeat_customer_ratio DESC, total_customers DESC LIMIT 50;",
+    "analysis": "Ratios near 1.0 indicate strong repeat engagement with the same employee; very small books are filtered with a minimum-customer constraint."
+  },
+  {
+    "question": "Which customers tend to order from multiple suppliers within a single month?",
+    "expected_format": "[{\"Customer\": \"Customer Name\", \"month\": \"2025-08\", \"suppliers_count\": 5}]",
+    "plan": "Per customer-month, count distinct suppliers appearing in their orders; return cases with two or more.",
+    "SQL_query": "WITH order_month AS ( SELECT o.OrderID, o.CustomerID, strftime('%Y-%m', o.OrderDate) AS ym FROM Orders o ) SELECT c.CompanyName AS Customer, om.ym AS month, COUNT(DISTINCT s.SupplierID) AS suppliers_count FROM order_month om JOIN [Order Details] od ON od.OrderID = om.OrderID JOIN Products p ON p.ProductID = od.ProductID JOIN Suppliers s ON s.SupplierID = p.SupplierID JOIN Customers c ON c.CustomerID = om.CustomerID GROUP BY om.CustomerID, om.ym HAVING suppliers_count >= 2 ORDER BY suppliers_count DESC, Customer, month LIMIT 100;",
+    "analysis": "Identifies months where customers sourced from multiple suppliers, indicating broader sourcing or mixed assortments."
+  },
+  {
+    "question": "Which customers’ purchasing habits suggest complementary product consumption?",
+    "expected_format": "[{\"Customer\": \"Customer Name\", \"complementary_products\": [\"Coffee\", \"Pastry\"]}]",
+    "plan": "For each customer, find frequently co-ordered product pairs within their baskets; use frequency as a complementarity signal.",
+    "SQL_query": "SELECT c.CompanyName AS Customer, CASE WHEN p1.ProductName < p2.ProductName THEN p1.ProductName ELSE p2.ProductName END AS Product1, CASE WHEN p1.ProductName < p2.ProductName THEN p2.ProductName ELSE p1.ProductName END AS Product2, COUNT(DISTINCT o.OrderID) AS pair_count FROM Orders o JOIN [Order Details] od1 ON od1.OrderID = o.OrderID JOIN [Order Details] od2 ON od2.OrderID = o.OrderID AND od2.ProductID > od1.ProductID JOIN Products p1 ON p1.ProductID = od1.ProductID JOIN Products p2 ON p2.ProductID = od2.ProductID JOIN Customers c ON c.CustomerID = o.CustomerID GROUP BY o.CustomerID, Product1, Product2 HAVING pair_count >= 2 ORDER BY pair_count DESC;",
+    "analysis": "Top co-purchased product pairs per customer imply complementary consumption; downstream, select top-N pairs per customer to populate the array."
+  },
+  {
+    "question": "Which regions prefer products from local suppliers versus international ones?",
+    "expected_format": "[{\"Region\": \"Region Name\", \"local_supplier_percentage\": 0.75}]",
+    "plan": "Use customer shipping country as region. Compute share of order lines where supplier country equals customer country.",
+    "SQL_query": "SELECT cust.Country AS Region, SUM(CASE WHEN s.Country = cust.Country THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS local_supplier_percentage FROM Orders o JOIN Customers cust ON cust.CustomerID = o.CustomerID JOIN [Order Details] od ON od.OrderID = o.OrderID JOIN Products p ON p.ProductID = od.ProductID JOIN Suppliers s ON s.SupplierID = p.SupplierID GROUP BY cust.Country ORDER BY local_supplier_percentage DESC;",
+    "analysis": "Local preference is measured at the line level by matching supplier country to the customer’s country; values closer to 1 indicate strong local sourcing."
+  },
+  {
+    "question": "Which products serve a similar role in different categories?",
+    "expected_format": "[{\"Product1\": \"Tofu\", \"Product2\": \"Camembert Pierrot\", \"role\": \"Protein\"]]",
+    "plan": "",
+    "SQL_query": "",
+    "analysis": ""
+  },
+  {
+    "question": "Which suppliers contribute to the same “meal context” (breakfast, dessert, etc.)?",
+    "expected_format": "[{\"MealContext\": \"Breakfast\", \"Suppliers\": [\"Supplier A\", \"Supplier B\"]}]",
+    "plan": "",
+    "SQL_query": "",
+    "analysis": ""
+  },
+  {
+    "question": "Which customers prefer beverages that pair well with bakery or confectionery items?",
+    "expected_format": "[{\"Customer\": \"Customer Name\", \"preferred_pairs\": [{\"Beverage\": \"Coffee\", \"Bakery\": \"Croissant\"}]}]",
+    "plan": "",
+    "SQL_query": "",
+    "analysis": ""
+  },
+  {
+    "question": "Which employees specialize in handling orders that mix categories (beverages + dairy)?",
+    "expected_format": "[{\"Employee\": \"Employee Name\", \"mixed_category_orders\": 27}]",
+    "plan": "",
+    "SQL_query": "",
+    "analysis": ""
+  },
+  {
+    "question": "Which supplier networks could be merged to reduce overlap in product co-purchase behavior?",
+    "expected_format": "[{\"SupplierGroup1\": [\"Supplier A\", \"Supplier B\"], \"SupplierGroup2\": [\"Supplier C\", \"Supplier D\"]}]",
+    "plan": "",
+    "SQL_query": "",
+    "analysis": ""
+  }
+]

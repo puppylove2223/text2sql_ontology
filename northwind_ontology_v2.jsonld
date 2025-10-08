@@ -1,0 +1,231 @@
+{
+    "@context": {
+      "Entity": "http://example.com/northwind/Entity",
+      "columns": "http://example.com/northwind/hasColumn",
+      "relationships": "http://example.com/northwind/hasRelationship",
+      "relationshipType": "http://example.com/northwind/relationshipType",
+      "description": "http://example.com/northwind/description",
+      "target": "http://example.com/northwind/target",
+      "on": "http://example.com/northwind/onColumn"
+    },
+    "@graph": [
+      {
+        "@type": "Entity",
+        "name": "Categories",
+        "description": "Categories represent product groupings, such as Beverages or Produce.",
+        "columns": [
+          { "name": "CategoryID", "type": "INTEGER", "description": "Primary key." },
+          { "name": "CategoryName", "type": "TEXT" },
+          { "name": "Description", "type": "TEXT" }
+        ],
+        "relationships": [
+          {
+            "name": "containsProducts",
+            "target": "Products",
+            "on": "CategoryID",
+            "relationshipType": "one-to-many",
+            "description": "A category can contain multiple products."
+          }
+        ]
+      },
+      {
+        "@type": "Entity",
+        "name": "Customers",
+        "description": "Customers are companies or individuals that place orders.",
+        "columns": [
+          { "name": "CustomerID", "type": "TEXT", "description": "Primary key." },
+          { "name": "CompanyName", "type": "TEXT" },
+          { "name": "ContactName", "type": "TEXT" },
+          { "name": "ContactTitle", "type": "TEXT" },
+          { "name": "Address", "type": "TEXT" },
+          { "name": "City", "type": "TEXT" },
+          { "name": "Country", "type": "TEXT" }
+        ],
+        "relationships": [
+          {
+            "name": "hasOrders",
+            "target": "Orders",
+            "on": "CustomerID",
+            "relationshipType": "one-to-many",
+            "description": "Each customer can place multiple orders."
+          }
+        ]
+      },
+      {
+        "@type": "Entity",
+        "name": "Employees",
+        "description": "Employees handle customer orders and may report to other employees.",
+        "columns": [
+          { "name": "EmployeeID", "type": "INTEGER", "description": "Primary key." },
+          { "name": "LastName", "type": "TEXT" },
+          { "name": "FirstName", "type": "TEXT" },
+          { "name": "Title", "type": "TEXT" },
+          { "name": "ReportsTo", "type": "INTEGER", "description": "References EmployeeID of the manager." }
+        ],
+        "relationships": [
+          {
+            "name": "handlesOrders",
+            "target": "Orders",
+            "on": "EmployeeID",
+            "relationshipType": "one-to-many",
+            "description": "An employee can handle multiple orders."
+          },
+          {
+            "name": "reportsTo",
+            "target": "Employees",
+            "on": "ReportsTo",
+            "relationshipType": "many-to-one",
+            "description": "An employee may report to a manager (another employee)."
+          }
+        ]
+      },
+      {
+        "@type": "Entity",
+        "name": "Suppliers",
+        "description": "Suppliers provide the products sold by Northwind.",
+        "columns": [
+          { "name": "SupplierID", "type": "INTEGER", "description": "Primary key." },
+          { "name": "CompanyName", "type": "TEXT" },
+          { "name": "ContactName", "type": "TEXT" },
+          { "name": "City", "type": "TEXT" },
+          { "name": "Country", "type": "TEXT" }
+        ],
+        "relationships": [
+          {
+            "name": "suppliesProducts",
+            "target": "Products",
+            "on": "SupplierID",
+            "relationshipType": "one-to-many",
+            "description": "Each supplier provides multiple products."
+          }
+        ]
+      },
+      {
+        "@type": "Entity",
+        "name": "Products",
+        "description": "Products are items available for sale.",
+        "columns": [
+          { "name": "ProductID", "type": "INTEGER", "description": "Primary key." },
+          { "name": "ProductName", "type": "TEXT" },
+          { "name": "SupplierID", "type": "INTEGER" },
+          { "name": "CategoryID", "type": "INTEGER" },
+          { "name": "UnitPrice", "type": "REAL" },
+          { "name": "UnitsInStock", "type": "INTEGER" }
+        ],
+        "relationships": [
+          {
+            "name": "belongsToCategory",
+            "target": "Categories",
+            "on": "CategoryID",
+            "relationshipType": "many-to-one",
+            "description": "Each product belongs to one category."
+          },
+          {
+            "name": "suppliedBy",
+            "target": "Suppliers",
+            "on": "SupplierID",
+            "relationshipType": "many-to-one",
+            "description": "Each product is supplied by one supplier."
+          },
+          {
+            "name": "includedInOrderDetails",
+            "target": "OrderDetails",
+            "on": "ProductID",
+            "relationshipType": "one-to-many",
+            "description": "Each product can appear in many order details."
+          }
+        ]
+      },
+      {
+        "@type": "Entity",
+        "name": "Orders",
+        "description": "Orders record customer purchases, handled by employees and shipped by shippers.",
+        "columns": [
+          { "name": "OrderID", "type": "INTEGER", "description": "Primary key." },
+          { "name": "CustomerID", "type": "TEXT" },
+          { "name": "EmployeeID", "type": "INTEGER" },
+          { "name": "OrderDate", "type": "DATE" },
+          { "name": "ShipVia", "type": "INTEGER" },
+          { "name": "Freight", "type": "REAL" }
+        ],
+        "relationships": [
+          {
+            "name": "orderedBy",
+            "target": "Customers",
+            "on": "CustomerID",
+            "relationshipType": "many-to-one",
+            "description": "Each order is placed by one customer."
+          },
+          {
+            "name": "handledBy",
+            "target": "Employees",
+            "on": "EmployeeID",
+            "relationshipType": "many-to-one",
+            "description": "Each order is managed by one employee."
+          },
+          {
+            "name": "containsOrderDetails",
+            "target": "OrderDetails",
+            "on": "OrderID",
+            "relationshipType": "one-to-many",
+            "description": "Each order contains one or more order details lines."
+          },
+          {
+            "name": "shippedVia",
+            "target": "Shippers",
+            "on": "ShipVia",
+            "relationshipType": "many-to-one",
+            "description": "Each order is shipped through one shipper."
+          }
+        ]
+      },
+      {
+        "@type": "Entity",
+        "name": "OrderDetails",
+        "description": "OrderDetails represent individual line items linking products and orders.",
+        "columns": [
+          { "name": "OrderID", "type": "INTEGER" },
+          { "name": "ProductID", "type": "INTEGER" },
+          { "name": "UnitPrice", "type": "REAL" },
+          { "name": "Quantity", "type": "INTEGER" },
+          { "name": "Discount", "type": "REAL" }
+        ],
+        "relationships": [
+          {
+            "name": "belongsToOrder",
+            "target": "Orders",
+            "on": "OrderID",
+            "relationshipType": "many-to-one",
+            "description": "Each order detail line belongs to a single order."
+          },
+          {
+            "name": "describesProduct",
+            "target": "Products",
+            "on": "ProductID",
+            "relationshipType": "many-to-one",
+            "description": "Each order detail line describes one product."
+          }
+        ]
+      },
+      {
+        "@type": "Entity",
+        "name": "Shippers",
+        "description": "Shippers are companies responsible for delivering orders to customers.",
+        "columns": [
+          { "name": "ShipperID", "type": "INTEGER", "description": "Primary key." },
+          { "name": "CompanyName", "type": "TEXT" },
+          { "name": "Phone", "type": "TEXT" }
+        ],
+        "relationships": [
+          {
+            "name": "shipsOrders",
+            "target": "Orders",
+            "on": "ShipperID",
+            "relationshipType": "one-to-many",
+            "description": "Each shipper handles multiple orders."
+          }
+        ]
+      }
+    ]
+  }
+  

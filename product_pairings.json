@@ -1,0 +1,2674 @@
+[
+  {
+    "product_name": "Chai",
+    "product_id": 1,
+    "pairs_with": [
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Teatime Chocolate Biscuits",
+        "product_id": 19,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Sir Rodney's Marmalade",
+        "product_id": 20,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Scottish Longbreads",
+        "product_id": 68,
+        "relationship": "semantic only"
+      },
+      {
+        "product_name": "Chocolade",
+        "product_id": 48,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Chang",
+    "product_id": 2,
+    "pairs_with": [
+      {
+        "product_name": "Teatime Chocolate Biscuits",
+        "product_id": 19,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Tunnbröd",
+        "product_id": 23,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Ravioli Angelo",
+        "product_id": 57,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Aniseed Syrup",
+    "product_id": 3,
+    "pairs_with": [
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Sir Rodney's Marmalade",
+        "product_id": 20,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Tunnbröd",
+        "product_id": 23,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Chef Anton's Cajun Seasoning",
+    "product_id": 4,
+    "pairs_with": [
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Genen Shouyu",
+        "product_id": 15,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Uncle Bob's Organic Dried Pears",
+        "product_id": 7,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Chef Anton's Gumbo Mix",
+    "product_id": 5,
+    "pairs_with": [
+      {
+        "product_name": "Gustaf's Knäckebröd",
+        "product_id": 22,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Sir Rodney's Marmalade",
+        "product_id": 20,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Teatime Chocolate Biscuits",
+        "product_id": 19,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Grandma's Boysenberry Spread",
+    "product_id": 6,
+    "pairs_with": [
+      {
+        "product_name": "Genen Shouyu",
+        "product_id": 15,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Teatime Chocolate Biscuits",
+        "product_id": 19,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Mascarpone Fabioli",
+        "product_id": 32,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Uncle Bob's Organic Dried Pears",
+    "product_id": 7,
+    "pairs_with": [
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Sir Rodney's Marmalade",
+        "product_id": 20,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Inlagd Sill",
+        "product_id": 36,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Chef Anton's Cajun Seasoning",
+        "product_id": 4,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Sir Rodney's Scones",
+        "product_id": 21,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Laughing Lumberjack Lager",
+        "product_id": 67,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Northwoods Cranberry Sauce",
+    "product_id": 8,
+    "pairs_with": [
+      {
+        "product_name": "Tunnbröd",
+        "product_id": 23,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Teatime Chocolate Biscuits",
+        "product_id": 19,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Mishi Kobe Niku",
+    "product_id": 9,
+    "pairs_with": [
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Sir Rodney's Marmalade",
+        "product_id": 20,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Gumbär Gummibärchen",
+        "product_id": 26,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Ikura",
+    "product_id": 10,
+    "pairs_with": [
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Sir Rodney's Marmalade",
+        "product_id": 20,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Teatime Chocolate Biscuits",
+        "product_id": 19,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Queso Cabrales",
+    "product_id": 11,
+    "pairs_with": [
+      {
+        "product_name": "Teatime Chocolate Biscuits",
+        "product_id": 19,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Inlagd Sill",
+        "product_id": 36,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Queso Manchego La Pastora",
+    "product_id": 12,
+    "pairs_with": [
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Sirop d'érable",
+        "product_id": 61,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Genen Shouyu",
+        "product_id": 15,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Gustaf's Knäckebröd",
+        "product_id": 22,
+        "relationship": "semantic only"
+      },
+      {
+        "product_name": "Gustaf's Knäckebröd",
+        "product_id": 22,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Guaraná Fantástica",
+        "product_id": 24,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Gumbär Gummibärchen",
+        "product_id": 26,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Maxilaku",
+        "product_id": 49,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Pâté chinois",
+        "product_id": 55,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Vegie-spread",
+        "product_id": 63,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Laughing Lumberjack Lager",
+        "product_id": 67,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Flotemysost",
+        "product_id": 71,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Röd Kaviar",
+        "product_id": 73,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Konbu",
+    "product_id": 13,
+    "pairs_with": [
+      {
+        "product_name": "Outback Lager",
+        "product_id": 70,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Teatime Chocolate Biscuits",
+        "product_id": 19,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Tofu",
+    "product_id": 14,
+    "pairs_with": [
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Raclette Courdavault",
+        "product_id": 59,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Outback Lager",
+        "product_id": 70,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Genen Shouyu",
+    "product_id": 15,
+    "pairs_with": [
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Outback Lager",
+        "product_id": 70,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Queso Manchego La Pastora",
+        "product_id": 12,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Chef Anton's Cajun Seasoning",
+        "product_id": 4,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Grandma's Boysenberry Spread",
+        "product_id": 6,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Nord-Ost Matjeshering",
+        "product_id": 30,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Gorgonzola Telino",
+        "product_id": 31,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Côte de Blaye",
+        "product_id": 38,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Gnocchi di nonna Alice",
+        "product_id": 56,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Pavlova",
+    "product_id": 16,
+    "pairs_with": [
+      {
+        "product_name": "Inlagd Sill",
+        "product_id": 36,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Ravioli Angelo",
+        "product_id": 57,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Alice Mutton",
+    "product_id": 17,
+    "pairs_with": [
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Teatime Chocolate Biscuits",
+        "product_id": 19,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Gustaf's Knäckebröd",
+        "product_id": 22,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Carnarvon Tigers",
+    "product_id": 18,
+    "pairs_with": [
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Sir Rodney's Marmalade",
+        "product_id": 20,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Inlagd Sill",
+        "product_id": 36,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Teatime Chocolate Biscuits",
+    "product_id": 19,
+    "pairs_with": [
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Outback Lager",
+        "product_id": 70,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Ravioli Angelo",
+        "product_id": 57,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Chai",
+        "product_id": 1,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Chang",
+        "product_id": 2,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Chef Anton's Gumbo Mix",
+        "product_id": 5,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Grandma's Boysenberry Spread",
+        "product_id": 6,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Northwoods Cranberry Sauce",
+        "product_id": 8,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Ikura",
+        "product_id": 10,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Queso Cabrales",
+        "product_id": 11,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Konbu",
+        "product_id": 13,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Alice Mutton",
+        "product_id": 17,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Schoggi Schokolade",
+        "product_id": 27,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Nord-Ost Matjeshering",
+        "product_id": 30,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Steeleye Stout",
+        "product_id": 35,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Chartreuse verte",
+        "product_id": 39,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Jack's New England Clam Chowder",
+        "product_id": 41,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Gula Malacca",
+        "product_id": 44,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Rogede sild",
+        "product_id": 45,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Zaanse koeken",
+        "product_id": 47,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Chocolade",
+        "product_id": 48,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Valkoinen suklaa",
+        "product_id": 50,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Camembert Pierrot",
+        "product_id": 60,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Sirop d'érable",
+        "product_id": 61,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Louisiana Fiery Hot Pepper Sauce",
+        "product_id": 65,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Mozzarella di Giovanni",
+        "product_id": 72,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Rhönbräu Klosterbier",
+        "product_id": 75,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Original Frankfurter grüne Soße",
+        "product_id": 77,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Sir Rodney's Marmalade",
+    "product_id": 20,
+    "pairs_with": [
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Tunnbröd",
+        "product_id": 23,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Gorgonzola Telino",
+        "product_id": 31,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Sir Rodney's Scones",
+        "product_id": 21,
+        "relationship": "semantic only"
+      },
+      {
+        "product_name": "Chai",
+        "product_id": 1,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Aniseed Syrup",
+        "product_id": 3,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Chef Anton's Gumbo Mix",
+        "product_id": 5,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Uncle Bob's Organic Dried Pears",
+        "product_id": 7,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Mishi Kobe Niku",
+        "product_id": 9,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Ikura",
+        "product_id": 10,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Carnarvon Tigers",
+        "product_id": 18,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Gumbär Gummibärchen",
+        "product_id": 26,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Rössle Sauerkraut",
+        "product_id": 28,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Inlagd Sill",
+        "product_id": 36,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Gravad lax",
+        "product_id": 37,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Spegesild",
+        "product_id": 46,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Manjimup Dried Apples",
+        "product_id": 51,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Camembert Pierrot",
+        "product_id": 60,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Wimmers gute Semmelknödel",
+        "product_id": 64,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Louisiana Fiery Hot Pepper Sauce",
+        "product_id": 65,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Mozzarella di Giovanni",
+        "product_id": 72,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Lakkalikööri",
+        "product_id": 76,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Sir Rodney's Scones",
+    "product_id": 21,
+    "pairs_with": [
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Ravioli Angelo",
+        "product_id": 57,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Uncle Bob's Organic Dried Pears",
+        "product_id": 7,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Sir Rodney's Marmalade",
+        "product_id": 20,
+        "relationship": "semantic only"
+      }
+    ]
+  },
+  {
+    "product_name": "Gustaf's Knäckebröd",
+    "product_id": 22,
+    "pairs_with": [
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Queso Manchego La Pastora",
+        "product_id": 12,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Gumbär Gummibärchen",
+        "product_id": 26,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Chef Anton's Gumbo Mix",
+        "product_id": 5,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Queso Manchego La Pastora",
+        "product_id": 12,
+        "relationship": "semantic only"
+      },
+      {
+        "product_name": "Alice Mutton",
+        "product_id": 17,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Thüringer Rostbratwurst",
+        "product_id": 29,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Sasquatch Ale",
+        "product_id": 34,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Steeleye Stout",
+        "product_id": 35,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Jack's New England Clam Chowder",
+        "product_id": 41,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Vegie-spread",
+        "product_id": 63,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Gudbrandsdalsost",
+        "product_id": 69,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Tunnbröd",
+    "product_id": 23,
+    "pairs_with": [
+      {
+        "product_name": "Sir Rodney's Marmalade",
+        "product_id": 20,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Inlagd Sill",
+        "product_id": 36,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Chang",
+        "product_id": 2,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Aniseed Syrup",
+        "product_id": 3,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Northwoods Cranberry Sauce",
+        "product_id": 8,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Rössle Sauerkraut",
+        "product_id": 28,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Ipoh Coffee",
+        "product_id": 43,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Manjimup Dried Apples",
+        "product_id": 51,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Filo Mix",
+        "product_id": 52,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Gnocchi di nonna Alice",
+        "product_id": 56,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Ravioli Angelo",
+        "product_id": 57,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Escargots de Bourgogne",
+        "product_id": 58,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Tarte au sucre",
+        "product_id": 62,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Gudbrandsdalsost",
+        "product_id": 69,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Outback Lager",
+        "product_id": 70,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Röd Kaviar",
+        "product_id": 73,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Longlife Tofu",
+        "product_id": 74,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Rhönbräu Klosterbier",
+        "product_id": 75,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Guaraná Fantástica",
+    "product_id": 24,
+    "pairs_with": [
+      {
+        "product_name": "Gorgonzola Telino",
+        "product_id": 31,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Queso Manchego La Pastora",
+        "product_id": 12,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Chartreuse verte",
+        "product_id": 39,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "NuNuCa Nuß-Nougat-Creme",
+    "product_id": 25,
+    "pairs_with": [
+      {
+        "product_name": "Outback Lager",
+        "product_id": 70,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Raclette Courdavault",
+        "product_id": 59,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Rogede sild",
+        "product_id": 45,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Gumbär Gummibärchen",
+    "product_id": 26,
+    "pairs_with": [
+      {
+        "product_name": "Sir Rodney's Marmalade",
+        "product_id": 20,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Queso Manchego La Pastora",
+        "product_id": 12,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Mishi Kobe Niku",
+        "product_id": 9,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Gustaf's Knäckebröd",
+        "product_id": 22,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Geitost",
+        "product_id": 33,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Lakkalikööri",
+        "product_id": 76,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Schoggi Schokolade",
+    "product_id": 27,
+    "pairs_with": [
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Mozzarella di Giovanni",
+        "product_id": 72,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Teatime Chocolate Biscuits",
+        "product_id": 19,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Rössle Sauerkraut",
+    "product_id": 28,
+    "pairs_with": [
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Sir Rodney's Marmalade",
+        "product_id": 20,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Tunnbröd",
+        "product_id": 23,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Original Frankfurter grüne Soße",
+        "product_id": 77,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Thüringer Rostbratwurst",
+    "product_id": 29,
+    "pairs_with": [
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Gustaf's Knäckebröd",
+        "product_id": 22,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Inlagd Sill",
+        "product_id": 36,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Nord-Ost Matjeshering",
+    "product_id": 30,
+    "pairs_with": [
+      {
+        "product_name": "Outback Lager",
+        "product_id": 70,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Teatime Chocolate Biscuits",
+        "product_id": 19,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Genen Shouyu",
+        "product_id": 15,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Scottish Longbreads",
+        "product_id": 68,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Longlife Tofu",
+        "product_id": 74,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Gorgonzola Telino",
+    "product_id": 31,
+    "pairs_with": [
+      {
+        "product_name": "Sir Rodney's Marmalade",
+        "product_id": 20,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Genen Shouyu",
+        "product_id": 15,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Guaraná Fantástica",
+        "product_id": 24,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Mascarpone Fabioli",
+        "product_id": 32,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Mascarpone Fabioli",
+    "product_id": 32,
+    "pairs_with": [
+      {
+        "product_name": "Gorgonzola Telino",
+        "product_id": 31,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Grandma's Boysenberry Spread",
+        "product_id": 6,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Geitost",
+    "product_id": 33,
+    "pairs_with": [
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Filo Mix",
+        "product_id": 52,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Gumbär Gummibärchen",
+        "product_id": 26,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Sasquatch Ale",
+    "product_id": 34,
+    "pairs_with": [
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Gustaf's Knäckebröd",
+        "product_id": 22,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Maxilaku",
+        "product_id": 49,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Steeleye Stout",
+    "product_id": 35,
+    "pairs_with": [
+      {
+        "product_name": "Teatime Chocolate Biscuits",
+        "product_id": 19,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Gustaf's Knäckebröd",
+        "product_id": 22,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Inlagd Sill",
+    "product_id": 36,
+    "pairs_with": [
+      {
+        "product_name": "Tunnbröd",
+        "product_id": 23,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Sir Rodney's Marmalade",
+        "product_id": 20,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Uncle Bob's Organic Dried Pears",
+        "product_id": 7,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Queso Cabrales",
+        "product_id": 11,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Pavlova",
+        "product_id": 16,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Carnarvon Tigers",
+        "product_id": 18,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Thüringer Rostbratwurst",
+        "product_id": 29,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Singaporean Hokkien Fried Mee",
+        "product_id": 42,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Rogede sild",
+        "product_id": 45,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Spegesild",
+        "product_id": 46,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Tourtière",
+        "product_id": 54,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Escargots de Bourgogne",
+        "product_id": 58,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Raclette Courdavault",
+        "product_id": 59,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Tarte au sucre",
+        "product_id": 62,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Flotemysost",
+        "product_id": 71,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Gravad lax",
+    "product_id": 37,
+    "pairs_with": [
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Raclette Courdavault",
+        "product_id": 59,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Sir Rodney's Marmalade",
+        "product_id": 20,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Côte de Blaye",
+    "product_id": 38,
+    "pairs_with": [
+      {
+        "product_name": "Outback Lager",
+        "product_id": 70,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Genen Shouyu",
+        "product_id": 15,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Chartreuse verte",
+    "product_id": 39,
+    "pairs_with": [
+      {
+        "product_name": "Raclette Courdavault",
+        "product_id": 59,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Longlife Tofu",
+        "product_id": 74,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Teatime Chocolate Biscuits",
+        "product_id": 19,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Guaraná Fantástica",
+        "product_id": 24,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Boston Crab Meat",
+    "product_id": 40,
+    "pairs_with": [
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Outback Lager",
+        "product_id": 70,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Chocolade",
+        "product_id": 48,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Jack's New England Clam Chowder",
+    "product_id": 41,
+    "pairs_with": [
+      {
+        "product_name": "Teatime Chocolate Biscuits",
+        "product_id": 19,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Gustaf's Knäckebröd",
+        "product_id": 22,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Sirop d'érable",
+        "product_id": 61,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Gula Malacca",
+        "product_id": 44,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Singaporean Hokkien Fried Mee",
+    "product_id": 42,
+    "pairs_with": [
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Inlagd Sill",
+        "product_id": 36,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Outback Lager",
+        "product_id": 70,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Ipoh Coffee",
+    "product_id": 43,
+    "pairs_with": [
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Raclette Courdavault",
+        "product_id": 59,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Tunnbröd",
+        "product_id": 23,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Scottish Longbreads",
+        "product_id": 68,
+        "relationship": "semantic only"
+      }
+    ]
+  },
+  {
+    "product_name": "Gula Malacca",
+    "product_id": 44,
+    "pairs_with": [
+      {
+        "product_name": "Escargots de Bourgogne",
+        "product_id": 58,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Jack's New England Clam Chowder",
+        "product_id": 41,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Teatime Chocolate Biscuits",
+        "product_id": 19,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Rogede sild",
+    "product_id": 45,
+    "pairs_with": [
+      {
+        "product_name": "Teatime Chocolate Biscuits",
+        "product_id": 19,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Inlagd Sill",
+        "product_id": 36,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "NuNuCa Nuß-Nougat-Creme",
+        "product_id": 25,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Spegesild",
+    "product_id": 46,
+    "pairs_with": [
+      {
+        "product_name": "Sir Rodney's Marmalade",
+        "product_id": 20,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Inlagd Sill",
+        "product_id": 36,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Zaanse koeken",
+    "product_id": 47,
+    "pairs_with": [
+      {
+        "product_name": "Teatime Chocolate Biscuits",
+        "product_id": 19,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Outback Lager",
+        "product_id": 70,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Chocolade",
+    "product_id": 48,
+    "pairs_with": [
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Teatime Chocolate Biscuits",
+        "product_id": 19,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Chai",
+        "product_id": 1,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Boston Crab Meat",
+        "product_id": 40,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Maxilaku",
+    "product_id": 49,
+    "pairs_with": [
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Sirop d'érable",
+        "product_id": 61,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Queso Manchego La Pastora",
+        "product_id": 12,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Sasquatch Ale",
+        "product_id": 34,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Valkoinen suklaa",
+    "product_id": 50,
+    "pairs_with": [
+      {
+        "product_name": "Teatime Chocolate Biscuits",
+        "product_id": 19,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Outback Lager",
+        "product_id": 70,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Manjimup Dried Apples",
+    "product_id": 51,
+    "pairs_with": [
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Sir Rodney's Marmalade",
+        "product_id": 20,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Tunnbröd",
+        "product_id": 23,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Filo Mix",
+    "product_id": 52,
+    "pairs_with": [
+      {
+        "product_name": "Geitost",
+        "product_id": 33,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Tunnbröd",
+        "product_id": 23,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Perth Pasties",
+    "product_id": 53,
+    "pairs_with": [
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Outback Lager",
+        "product_id": 70,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Raclette Courdavault",
+        "product_id": 59,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Tourtière",
+    "product_id": 54,
+    "pairs_with": [
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Outback Lager",
+        "product_id": 70,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Inlagd Sill",
+        "product_id": 36,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Pâté chinois",
+    "product_id": 55,
+    "pairs_with": [
+      {
+        "product_name": "Outback Lager",
+        "product_id": 70,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Gudbrandsdalsost",
+        "product_id": 69,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Queso Manchego La Pastora",
+        "product_id": 12,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Gnocchi di nonna Alice",
+    "product_id": 56,
+    "pairs_with": [
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Genen Shouyu",
+        "product_id": 15,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Tunnbröd",
+        "product_id": 23,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Ravioli Angelo",
+    "product_id": 57,
+    "pairs_with": [
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Teatime Chocolate Biscuits",
+        "product_id": 19,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Tunnbröd",
+        "product_id": 23,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Chang",
+        "product_id": 2,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Pavlova",
+        "product_id": 16,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Sir Rodney's Scones",
+        "product_id": 21,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Escargots de Bourgogne",
+    "product_id": 58,
+    "pairs_with": [
+      {
+        "product_name": "Outback Lager",
+        "product_id": 70,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Tunnbröd",
+        "product_id": 23,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Inlagd Sill",
+        "product_id": 36,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Gula Malacca",
+        "product_id": 44,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Raclette Courdavault",
+    "product_id": 59,
+    "pairs_with": [
+      {
+        "product_name": "Sirop d'érable",
+        "product_id": 61,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Inlagd Sill",
+        "product_id": 36,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Tofu",
+        "product_id": 14,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "NuNuCa Nuß-Nougat-Creme",
+        "product_id": 25,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Gravad lax",
+        "product_id": 37,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Chartreuse verte",
+        "product_id": 39,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Ipoh Coffee",
+        "product_id": 43,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Perth Pasties",
+        "product_id": 53,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Camembert Pierrot",
+    "product_id": 60,
+    "pairs_with": [
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Teatime Chocolate Biscuits",
+        "product_id": 19,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Sir Rodney's Marmalade",
+        "product_id": 20,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Sirop d'érable",
+    "product_id": 61,
+    "pairs_with": [
+      {
+        "product_name": "Queso Manchego La Pastora",
+        "product_id": 12,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Teatime Chocolate Biscuits",
+        "product_id": 19,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Raclette Courdavault",
+        "product_id": 59,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Jack's New England Clam Chowder",
+        "product_id": 41,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Maxilaku",
+        "product_id": 49,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Tarte au sucre",
+    "product_id": 62,
+    "pairs_with": [
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Tunnbröd",
+        "product_id": 23,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Inlagd Sill",
+        "product_id": 36,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Vegie-spread",
+    "product_id": 63,
+    "pairs_with": [
+      {
+        "product_name": "Queso Manchego La Pastora",
+        "product_id": 12,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Gustaf's Knäckebröd",
+        "product_id": 22,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Wimmers gute Semmelknödel",
+    "product_id": 64,
+    "pairs_with": [
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Outback Lager",
+        "product_id": 70,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Sir Rodney's Marmalade",
+        "product_id": 20,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Louisiana Fiery Hot Pepper Sauce",
+    "product_id": 65,
+    "pairs_with": [
+      {
+        "product_name": "Teatime Chocolate Biscuits",
+        "product_id": 19,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Sir Rodney's Marmalade",
+        "product_id": 20,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Louisiana Hot Spiced Okra",
+    "product_id": 66,
+    "pairs_with": [
+      {
+        "product_name": "Sir Rodney's Marmalade",
+        "product_id": 20,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Gustaf's Knäckebröd",
+        "product_id": 22,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Genen Shouyu",
+        "product_id": 15,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Chai",
+        "product_id": 1,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Aniseed Syrup",
+        "product_id": 3,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Chef Anton's Cajun Seasoning",
+        "product_id": 4,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Grandma's Boysenberry Spread",
+        "product_id": 6,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Uncle Bob's Organic Dried Pears",
+        "product_id": 7,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Northwoods Cranberry Sauce",
+        "product_id": 8,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Mishi Kobe Niku",
+        "product_id": 9,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Ikura",
+        "product_id": 10,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Queso Cabrales",
+        "product_id": 11,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Queso Manchego La Pastora",
+        "product_id": 12,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Konbu",
+        "product_id": 13,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Tofu",
+        "product_id": 14,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Pavlova",
+        "product_id": 16,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Alice Mutton",
+        "product_id": 17,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Carnarvon Tigers",
+        "product_id": 18,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Teatime Chocolate Biscuits",
+        "product_id": 19,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Sir Rodney's Scones",
+        "product_id": 21,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Tunnbröd",
+        "product_id": 23,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Gumbär Gummibärchen",
+        "product_id": 26,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Schoggi Schokolade",
+        "product_id": 27,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Rössle Sauerkraut",
+        "product_id": 28,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Thüringer Rostbratwurst",
+        "product_id": 29,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Gorgonzola Telino",
+        "product_id": 31,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Mascarpone Fabioli",
+        "product_id": 32,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Geitost",
+        "product_id": 33,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Sasquatch Ale",
+        "product_id": 34,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Steeleye Stout",
+        "product_id": 35,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Inlagd Sill",
+        "product_id": 36,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Gravad lax",
+        "product_id": 37,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Côte de Blaye",
+        "product_id": 38,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Boston Crab Meat",
+        "product_id": 40,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Singaporean Hokkien Fried Mee",
+        "product_id": 42,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Ipoh Coffee",
+        "product_id": 43,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Rogede sild",
+        "product_id": 45,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Spegesild",
+        "product_id": 46,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Zaanse koeken",
+        "product_id": 47,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Chocolade",
+        "product_id": 48,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Maxilaku",
+        "product_id": 49,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Valkoinen suklaa",
+        "product_id": 50,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Manjimup Dried Apples",
+        "product_id": 51,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Filo Mix",
+        "product_id": 52,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Perth Pasties",
+        "product_id": 53,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Tourtière",
+        "product_id": 54,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Gnocchi di nonna Alice",
+        "product_id": 56,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Ravioli Angelo",
+        "product_id": 57,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Raclette Courdavault",
+        "product_id": 59,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Camembert Pierrot",
+        "product_id": 60,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Tarte au sucre",
+        "product_id": 62,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Vegie-spread",
+        "product_id": 63,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Wimmers gute Semmelknödel",
+        "product_id": 64,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Louisiana Fiery Hot Pepper Sauce",
+        "product_id": 65,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Laughing Lumberjack Lager",
+        "product_id": 67,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Scottish Longbreads",
+        "product_id": 68,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Gudbrandsdalsost",
+        "product_id": 69,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Flotemysost",
+        "product_id": 71,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Mozzarella di Giovanni",
+        "product_id": 72,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Röd Kaviar",
+        "product_id": 73,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Rhönbräu Klosterbier",
+        "product_id": 75,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Lakkalikööri",
+        "product_id": 76,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Original Frankfurter grüne Soße",
+        "product_id": 77,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Laughing Lumberjack Lager",
+    "product_id": 67,
+    "pairs_with": [
+      {
+        "product_name": "Queso Manchego La Pastora",
+        "product_id": 12,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Uncle Bob's Organic Dried Pears",
+        "product_id": 7,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Scottish Longbreads",
+    "product_id": 68,
+    "pairs_with": [
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Nord-Ost Matjeshering",
+        "product_id": 30,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Gudbrandsdalsost",
+        "product_id": 69,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Chai",
+        "product_id": 1,
+        "relationship": "semantic only"
+      },
+      {
+        "product_name": "Ipoh Coffee",
+        "product_id": 43,
+        "relationship": "semantic only"
+      }
+    ]
+  },
+  {
+    "product_name": "Gudbrandsdalsost",
+    "product_id": 69,
+    "pairs_with": [
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Tunnbröd",
+        "product_id": 23,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Gustaf's Knäckebröd",
+        "product_id": 22,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Pâté chinois",
+        "product_id": 55,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Scottish Longbreads",
+        "product_id": 68,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Outback Lager",
+    "product_id": 70,
+    "pairs_with": [
+      {
+        "product_name": "Teatime Chocolate Biscuits",
+        "product_id": 19,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Konbu",
+        "product_id": 13,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Tunnbröd",
+        "product_id": 23,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Tofu",
+        "product_id": 14,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Genen Shouyu",
+        "product_id": 15,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "NuNuCa Nuß-Nougat-Creme",
+        "product_id": 25,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Nord-Ost Matjeshering",
+        "product_id": 30,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Côte de Blaye",
+        "product_id": 38,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Boston Crab Meat",
+        "product_id": 40,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Singaporean Hokkien Fried Mee",
+        "product_id": 42,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Zaanse koeken",
+        "product_id": 47,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Valkoinen suklaa",
+        "product_id": 50,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Perth Pasties",
+        "product_id": 53,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Tourtière",
+        "product_id": 54,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Pâté chinois",
+        "product_id": 55,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Escargots de Bourgogne",
+        "product_id": 58,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Wimmers gute Semmelknödel",
+        "product_id": 64,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Flotemysost",
+    "product_id": 71,
+    "pairs_with": [
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Queso Manchego La Pastora",
+        "product_id": 12,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Inlagd Sill",
+        "product_id": 36,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Mozzarella di Giovanni",
+    "product_id": 72,
+    "pairs_with": [
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Teatime Chocolate Biscuits",
+        "product_id": 19,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Sir Rodney's Marmalade",
+        "product_id": 20,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Schoggi Schokolade",
+        "product_id": 27,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Röd Kaviar",
+    "product_id": 73,
+    "pairs_with": [
+      {
+        "product_name": "Tunnbröd",
+        "product_id": 23,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Queso Manchego La Pastora",
+        "product_id": 12,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Longlife Tofu",
+    "product_id": 74,
+    "pairs_with": [
+      {
+        "product_name": "Tunnbröd",
+        "product_id": 23,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Chartreuse verte",
+        "product_id": 39,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Nord-Ost Matjeshering",
+        "product_id": 30,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Rhönbräu Klosterbier",
+    "product_id": 75,
+    "pairs_with": [
+      {
+        "product_name": "Tunnbröd",
+        "product_id": 23,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Teatime Chocolate Biscuits",
+        "product_id": 19,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Lakkalikööri",
+    "product_id": 76,
+    "pairs_with": [
+      {
+        "product_name": "Gumbär Gummibärchen",
+        "product_id": 26,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Sir Rodney's Marmalade",
+        "product_id": 20,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      }
+    ]
+  },
+  {
+    "product_name": "Original Frankfurter grüne Soße",
+    "product_id": 77,
+    "pairs_with": [
+      {
+        "product_name": "Teatime Chocolate Biscuits",
+        "product_id": 19,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Louisiana Hot Spiced Okra",
+        "product_id": 66,
+        "relationship": "data-driven"
+      },
+      {
+        "product_name": "Rössle Sauerkraut",
+        "product_id": 28,
+        "relationship": "data-driven"
+      }
+    ]
+  }
+]
